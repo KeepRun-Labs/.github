@@ -88,7 +88,7 @@ research publications and evaluation tools.
 ## Notre mission
 
 KeepRun Labs est le laboratoire de recherche de KeepRun,
-basé en France, consacrée à la fiabilité, à l'autonomie
+basé en France, consacré à la fiabilité, à l'autonomie
 et à l'efficacité des agents d'intelligence artificielle
 appliqués au développement logiciel.
 
