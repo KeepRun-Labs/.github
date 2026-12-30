@@ -7,8 +7,7 @@
 ---
 
 ## Our mission
-
-KeepRun Labs is an independent research initiative based in France,
+KeepRun Labs is the research lab of KeepRun, based in France,
 focused on the reliability, autonomy and efficiency of AI agents
 in software engineering.
 
@@ -88,8 +87,8 @@ research publications and evaluation tools.
 
 ## Notre mission
 
-KeepRun Labs est une initiative indépendante de recherche
-basée en France, consacrée à la fiabilité, à l'autonomie
+KeepRun Labs est le laboratoire de recherche de KeepRun,
+basé en France, consacrée à la fiabilité, à l'autonomie
 et à l'efficacité des agents d'intelligence artificielle
 appliqués au développement logiciel.
 
