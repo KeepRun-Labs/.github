@@ -1,4 +1,4 @@
-# KeepRun Labs
+![KeepRun Labs](./KeepRun%20Labs.png)
 
 ### Research on reliable AI software agents
 
